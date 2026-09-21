@@ -1,0 +1,46 @@
+# --- Secrets -----------------------------------------------------------
+# Never commit real credentials. The .example files are the templates.
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# --- Python ------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Node / Next -------------------------------------------------------
+node_modules/
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# --- Vercel ------------------------------------------------------------
+.vercel
+
+# --- Local databases ---------------------------------------------------
+# The bundled demo database in backend/demo/ is committed on purpose; these
+# are scratch copies.
+*.sqlite
+*.sqlite3
+local.db
+probe.db
+
+# --- Editors and OS ----------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Misc --------------------------------------------------------------
+*.log
+Screenshot*.png
