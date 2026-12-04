@@ -154,13 +154,16 @@ git clone https://github.com/Rutendof/nexora.git
 cd nexora
 ```
 
-### 1. Database
+### 1. Database (optional)
+
+The backend runs without a database server: by default it creates a local SQLite file seeded with demo data. To use PostgreSQL instead:
 
 ```bash
+cp .env.example .env        # set POSTGRES_PASSWORD
 docker compose up -d
 ```
 
-Postgres 17 starts on port **5433**.
+Postgres 17 starts on port **5433**. Then set `DATABASE_URL` in `backend/.env` (see `backend/.env.example`).
 
 ### 2. Backend
 

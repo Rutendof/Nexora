@@ -2,9 +2,9 @@ from pydantic_settings import BaseSettings
 
 
 class Settings(BaseSettings):
-    database_url: str = (
-        "postgresql://nexora:nexora_dev_password@localhost:5432/nexora"
-    )
+    # Defaults to a local SQLite file (seeded from the bundled demo data) so the
+    # app runs with no credentials. Set DATABASE_URL for PostgreSQL.
+    database_url: str = "sqlite:///./nexora-dev.db"
 
     # Dev-only default. MUST be overridden via JWT_SECRET_KEY in production.
     jwt_secret_key: str = "dev-only-insecure-jwt-secret-change-me"
