@@ -4,7 +4,7 @@
 
 **An operations platform that triages, routes and assigns every request the moment it arrives, then tells you when the numbers move.**
 
-[**Live demo**](https://nexora-one-khaki.vercel.app) &nbsp;·&nbsp; [Features](#what-it-does) &nbsp;·&nbsp; [Engineering decisions](#engineering-decisions-worth-reading) &nbsp;·&nbsp; [Run it locally](#running-it-locally)
+[**Live demo**](https://nexora-one-khaki.vercel.app) &nbsp;·&nbsp; [Case study](https://rutendo-simango-portfolio.vercel.app/case-study/13) &nbsp;·&nbsp; [Features](#what-it-does) &nbsp;·&nbsp; [Engineering decisions](#engineering-decisions-worth-reading) &nbsp;·&nbsp; [Run it locally](#running-it-locally)
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
